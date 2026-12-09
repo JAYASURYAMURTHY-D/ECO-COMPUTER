@@ -1,0 +1,6 @@
+{
+  "name": "Eco Computer",
+  "description": "AI-Driven Local Carbon Audit tool for real-time digital footprint monitoring and green optimization suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
